@@ -4,6 +4,16 @@
   "version": "1.0.0",
   "type": "module",
   "scripts": {"dev": "vite", "build": "vite build", "preview": "vite preview"},
-  "dependencies": {"@vitejs/plugin-react": "latest", "vite": "latest", "react": "latest", "react-dom": "latest", "lucide-react": "latest"},
+  "dependencies": {
+    "@vitejs/plugin-react": "^4.3.4",
+    "vite": "^5.4.14",
+    "react": "latest",
+    "react-dom": "latest",
+    "lucide-react": "latest"
+  },
+  "overrides": {
+    "esbuild": "npm:esbuild-wasm@^0.21.5",
+    "rollup": "npm:@rollup/wasm-node@^4.24.0"
+  },
   "devDependencies": {}
 }
